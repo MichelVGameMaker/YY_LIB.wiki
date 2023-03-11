@@ -58,9 +58,10 @@ The struct is mainly flat with two nested structs
   |objectId		 |	       |                                | 
 
 ## <a name="over">Overriden Property json</a>
-A property is a variable from the [Variables Definitions] section of the Object Editor. 
-Property json appear in object files and within instances data in room files.
-Properties need to use the proper category in object files (Property or overriddenProperty) and to reference the proper object (where it is defined)Overridden properties are those inherited from parents/ancestors but modified for the current object. They appear in the object file using the overriddenProperty type and reference the ??? and in instance.
+A property is a variable from the [Variables Definitions] section of the Object Editor.   
+Property json appear in object files and within instances data in room files.  
+Properties need to use the proper category in object files (Property or overriddenProperty) and to reference the proper object (where it is defined). 
+Overridden properties are those inherited from parents/ancestors but modified for the current object. They appear in the object file using the overriddenProperty type and reference the ??? and in instance.
   The struct is mainly flat with two nested structs
   |Attribute             |Type         | Value (= or example)	        | Definition/Note
   |---                   |---          | ---                            | ---
