@@ -33,8 +33,8 @@ properties array and overriddenProperties arrays are the most important attribut
   |physicsShapePoints:   |{array},     | Ex: []                          | value of the associated physic attribute, YY does not modify this.
   |eventList:            |{array},     | Ex: []                          | list of events defined in Game Maker. Each defined as a struct. YY does not modify this.
   |tags:                 |{array},     | Ex: []                          | I think this is the list of tags defined for the object. YY does not modify this.
-  |**properties**:           |{array}      | Ex: []                          | array of properties [Property json](#prop) (see format below)
-  |**overriddenProperties**: |{array}      | Ex: []                          | array of overriden properties [Overriden Property json](#over) (see format below)
+  |**properties**:           |{array}      | Ex: []                          | array of [Property json](#prop) (see format below)
+  |**overriddenProperties**: |{array}      | Ex: []                          | array of [Overriden Property json](#over) (see format below)
   |parent:               |{struct},    | {see below},                    | a struct with two attributes (name, path) pointing to the folder resource (Group from Game MAker IDE)? I do not use this.	
   |  >name:           |{string},    | Ex: "MyGroup",                  | name of the folder resource as it appears in your Game Maker project.
   |  >path:           |{file path}, | Ex: folders/MyGroup/MyGroup.yy",| path to the folder resource. Path is relative to the Game Maker project directory.
