@@ -11,7 +11,7 @@ yy_room constructor returns a struct that has two important private variables:
 ## methods
 It also comes with the following methods:
 ### Data Management from / to .yy file:
-  .se* t_from_file(gm_project_directory, room_name):                            Parse the Game Maker room .yy file targeted by the specified path and room name, and store its data in the __struct variable.
+*   .set_from_file(gm_project_directory, room_name):                            Parse the Game Maker room .yy file targeted by the specified path and room name, and store its data in the __struct variable.
 *   .save_to_directory():							                              Save the data from the __struct variable to the associated Game Maker room .yy file, with proper formating.
 *   .get_project_directory():						                              Return the Game Maker directory defined for this yy_room, the one that will be used to save back data to the .yy file.
 *   .is_set():									                              Return true if this yy_struct has set its data... sort of.
