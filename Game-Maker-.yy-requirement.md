@@ -1,11 +1,6 @@
 **.yy json file specification**
 This section is not Game Maker specification but the results from my very limited retro-engineering
 
-YY manages data accordingly to what Game Maker expects. In particular:
-- adding an instance to the instances_creation_order when creating it into a room.
-- referencing the proper type and object when defining a property into an object.
-- referencing the proper object when setting a property value into an instance and making sure the property exists before doing so.
-
 ### Properties
 A property is a variable from the [Variables Definitions] section of the Object Editor.
 Properties need to use the proper category in object files (Property or overriddenProperty) and to reference the proper object (where it is defined), in object files and for instances data in room files.
