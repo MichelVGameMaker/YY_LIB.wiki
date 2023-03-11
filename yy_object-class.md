@@ -9,7 +9,7 @@ yy_room constructor returns a struct that has two important private variables:
 * one storing the **path** to the Game Maker project directory.
 
 ## Methods
-It also comes with the following methods:
+It comes with the following methods:
 ### Data Management from / to .yy file:
 *   .set_from_file(gm_project_directory, object_name): Parse the Game Maker object .yy file targeted by the specified path and object name, and store its data in the __struct variable.
 *   .save_to_directory():                              Save the data from the __struct variable to the associated Game Maker object .yy file, with proper formating.
