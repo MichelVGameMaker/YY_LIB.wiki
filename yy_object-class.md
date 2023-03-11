@@ -1,5 +1,5 @@
 ## Arguments
-yy_room constructor requires two arguments: 
+yy_object constructor requires two arguments: 
 * the Game Maker project **directory** where the object is stored (string)
 * and the **name** of the object (string).
 
