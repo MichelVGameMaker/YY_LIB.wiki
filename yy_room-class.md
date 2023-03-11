@@ -1,14 +1,14 @@
-## argument
+## Arguments
 yy_room constructor requires two arguments: 
 * the Game Maker project **directory** where the room is stored (string)
 * and the **name** of the room (string).
 
-## return
+## Return
 yy_room constructor returns a struct that has two important private variables: 
 * one storing the **data** from Game Maker .yy file
 * one storing the **path** to the Game Maker project directory.
 
-## methods
+## Methods
 It also comes with the following methods:
 ### Data Management from / to .yy file:
 *   .set_from_file(gm_project_directory, room_name):                            Parse the Game Maker room .yy file targeted by the specified path and room name, and store its data in the __struct variable.
