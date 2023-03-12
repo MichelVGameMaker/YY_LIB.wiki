@@ -1,5 +1,4 @@
-**.yy json file specification**
-This section is not Game Maker specification but the results from my very limited retro-engineering
+This section is NOT Game Maker specification but the results from my very limited retro-engineering
 
 YY uses the serialized format for tiles data. This is just the list of all tiles data one after another (considering tile index and mirroring). Game Maker 2.3 introduced a new format which is the compressed format which is more complex to encode. Game Maker will automaticaly translates tiles data frop the serialized format to the compressed format so that we can just lazily parse data using the serialized formating. Please note that if you change a tile layer in a project cureently opened in Game Mzker IDE, you will need to close and reopen the room for your changes to be reflected in the room editor.
 
